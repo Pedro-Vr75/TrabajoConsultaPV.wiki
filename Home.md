@@ -5,7 +5,7 @@
 - Enviar una función como parámetro.  
 
 -------------------------------------------------------------------------------------------------------------------------------------
-## **Descripción: **  
+## Descripción:     
 
 Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese método estable lo siguiente:  
 <img width="672" height="207" alt="image" src="https://github.com/user-attachments/assets/33942131-439c-4514-a307-d617fd200443" />  
