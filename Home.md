@@ -1,16 +1,16 @@
-**1. Función de Integración: Simpson 1/3**
+**1. Función de Integración: Simpson 1/3**/n
 
 def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val xMedio = (a + b) / 2.0
   (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6.0
 }
 
-a | Límite inferior de la integral
-b | Límite superior de la integral
-f | Función a integrar (tipo Double => Double)
+a | Límite inferior de la integral/n
+b | Límite superior de la integral/n
+f | Función a integrar (tipo Double => Double)/n
 
 -------------------------------------------------------------------------------------------------------------------------------------
-**2. Función para calcular el error aproximado**
+**2. Función para calcular el error aproximado**/n
 
 def errorAprox(valorEsperado: Double, valorObtenido: Double): Double = valorEsperado - valorObtenido
 
