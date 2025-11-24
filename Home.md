@@ -54,3 +54,4 @@ Cada integral muestra:
 -Valor obtenido por la aproximación numérica  
 -Valor esperado (referencia teórica o calculada)  
 -Error aproximado  
+
