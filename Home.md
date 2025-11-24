@@ -53,5 +53,7 @@ def f7(x: Double): Double = 1.0 / (1 + x * x)
 Cada integral muestra:  
 -Valor obtenido por la aproximación numérica  
 -Valor esperado (referencia teórica o calculada)  
--Error aproximado  
+-Error aproximado   
+<img width="532" height="902" alt="image" src="https://github.com/user-attachments/assets/385171b4-4d45-4176-b2b1-bfd7629838f7" />
+
 
