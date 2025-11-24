@@ -1,4 +1,4 @@
-**## Programación Funcional y Reactiva**  
+## **Programación Funcional y Reactiva**
 
 **Objetivos:**  
 - Aplicar los conocimientos sobre funciones de orden superior.  
@@ -8,7 +8,7 @@
 ## **Descripción:**  
 Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese método estable lo siguiente:  
 <img width="672" height="207" alt="image" src="https://github.com/user-attachments/assets/33942131-439c-4514-a307-d617fd200443" />  
-## ¿Qué es la Regla de Simpson 1/3?
+## ¿Qué es la Regla de Simpson 1/3?  
 La Regla de Simpson 1/3 es un método de integración numérica, es decir, una forma de aproximar el valor de una integral definida.  
 **Se la utiliza cuando: **  
 -No es fácil calcularla analíticament.    
