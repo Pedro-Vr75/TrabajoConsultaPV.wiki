@@ -1,4 +1,5 @@
 **1. Función de Integración: Simpson 1/3**
+
 def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val xMedio = (a + b) / 2.0
   (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6.0
@@ -10,10 +11,12 @@ f | Función a integrar (tipo Double => Double)
 
 -------------------------------------------------------------------------------------------------------------------------------------
 **2. Función para calcular el error aproximado**
+
 def errorAprox(valorEsperado: Double, valorObtenido: Double): Double = valorEsperado - valorObtenido
 
 -------------------------------------------------------------------------------------------------------------------------------------
 **3. Funciones utilizadas para las integrales**
+
 En este caso yo utilice funciones con nombre, para hacer un código mas claro y fácil de entender.
 def f1(x: Double): Double = -x * x + 8 * x - 12
 def f2(x: Double): Double = 3 * x * x
@@ -25,6 +28,7 @@ def f7(x: Double): Double = 1.0 / (1 + x * x)
 
 -------------------------------------------------------------------------------------------------------------------------------------
 **4. Resultados de las Integrales con Simpson 1/3**
+
 Cada integral muestra:
 -Valor obtenido por la aproximación numérica
 -Valor esperado (referencia teórica o calculada)
